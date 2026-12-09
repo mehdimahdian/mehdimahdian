@@ -42,3 +42,4 @@ Most of my other projects are private because they run production systems.
 ## 📫 Get in touch
 
 - Web: [mahdian.net](https://mahdian.net/)
+- Questions about one of my projects? Open an issue in its repository.
